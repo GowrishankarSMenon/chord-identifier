@@ -1,0 +1,15 @@
+roots: ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"]
+qualities: ["maj","min","7","maj7","sus2","sus4","dim","aug","N"]
+allow_slash_bass: false
+map_rules:
+  "maj6": "maj"
+  "6": "maj"
+  "add9": "maj"
+  "min6": "min"
+  "m6": "min"
+  "m7": "min"
+  "9": "7"
+  "sus": "sus4"
+  "dim7": "dim"
+  "°": "dim"
+  "+": "aug"
